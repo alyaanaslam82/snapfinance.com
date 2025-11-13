@@ -1,0 +1,28 @@
+{
+  "name": "Snap Finance",
+  "short_name": "Snap Finance",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "prefer_related_applications": true,
+  "related_applications": [
+    {
+      "platform": "play",
+      "id": "com.appster.payix.snapfinance",
+      "url": "https://play.google.com/store/apps/details?id=com.appster.payix.snapfinance&hl=es_419&gl=US"
+    }
+  ],
+  "start_url": "."
+}
